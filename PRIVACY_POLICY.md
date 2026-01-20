@@ -1,16 +1,16 @@
-# Privacy Policy for IQ Mastery
+# Privacy Policy for Math Sticks Master Puzzle
 
 **Last Updated: January 20, 2026**
 
 ## Introduction
 
-This Privacy Policy describes how IQ Mastery ("we", "our", or "the app") handles information when you use our matchstick puzzle game application. We are committed to protecting your privacy and being transparent about our data practices.
+This Privacy Policy describes how Math Sticks Master Puzzle ("we", "our", or "the app") handles information when you use our matchstick puzzle game application. We are committed to protecting your privacy and being transparent about our data practices.
 
 ## Information We Collect
 
 ### Information Collected Automatically
 
-IQ Mastery is designed with privacy in mind. The app operates primarily offline and stores data locally on your device. We collect and store the following information locally:
+Math Sticks Master Puzzle is designed with privacy in mind. The app operates primarily offline and stores data locally on your device. We collect and store the following information locally:
 
 - **Game Progress**: Your puzzle completion status, star ratings, and level progression
 - **Game Statistics**: Number of puzzles solved, moves made, and performance metrics
@@ -46,11 +46,11 @@ All data collected is stored locally on your device using Hive (local storage) a
 
 ## Third-Party Services
 
-IQ Mastery does not integrate with any third-party services, analytics platforms, or advertising networks. The app operates completely offline and does not communicate with external servers.
+Math Sticks Master Puzzle does not integrate with any third-party services, analytics platforms, or advertising networks. The app operates completely offline and does not communicate with external servers.
 
 ## Children's Privacy
 
-IQ Mastery is suitable for users of all ages, including children. Since we do not collect any personal information or transmit data over the internet, the app complies with children's privacy protection regulations including COPPA (Children's Online Privacy Protection Act).
+Math Sticks Master Puzzle is suitable for users of all ages, including children. Since we do not collect any personal information or transmit data over the internet, the app complies with children's privacy protection regulations including COPPA (Children's Online Privacy Protection Act).
 
 ## Permissions
 
@@ -85,11 +85,11 @@ Since all data is stored locally on your device, you have complete control over 
 
 If you have any questions, concerns, or suggestions regarding this Privacy Policy or our privacy practices, please contact us at:
 
-**Email**: [your-email@example.com]
+**Email**: [flutter.ipopsolution@gmail.com]
 
 ## Consent
 
-By using IQ Mastery, you consent to this Privacy Policy and agree to its terms.
+By using Math Sticks Master Puzzle, you consent to this Privacy Policy and agree to its terms.
 
 ---
 
